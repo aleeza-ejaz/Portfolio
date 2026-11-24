@@ -1,27 +1,33 @@
 ## Overview
-During the Spring of 2026, I worked with 
-As a perfected body of work, they stand to document the thoughts and experiments that led to a finished product. In this way, they act as an extension of the artist.
+Collaborating with CommuterLink and NYIT’s Academic Technology Services to design and develop Resource Central, an educational Canvas course that centralizes commuting, advising, and support resources for students and staff.
 
+- Developed interactive course modules with a focus on usability, mobile accessibility, and intuitive information architecture
 
-In the Spring semester of 2026, I took a Web Design course offered by my university. We were taught the fundamentals of front-end development, along with the importance of establishing an online brand for creatives in this day and age. Before applying to internships, I challenged myself to put together portfolio website to serve as my platform on the internet.
+- Promoted campus connectivity and sustainable commuting by improving the visibility of transportation and advising resources
 
+- Worked cross-functionally with campus departments to organize and present resources in a clear, user-centered format
 ## The Challenge
 Designing and building a website that would best convey: "Hi, I'm Aleeza, and this is what I do." 
 
-## Tech Stack {box}
-+ **HTML5**:  structure, bringing in my voice
-+ **CSS3**: stylization, sharing my vision 
-+ **JS**: automation, building the details
+## DETAILS {box table}
+### TECH STACK
+**HTML5**:  page + content structure
+**CSS3**: stylization
+**Genially**: custom HTML embeds
 
-## Details {box}
-**18-year-old me inspired this project the most.**
-In my senior year of high school, I joined the Yearbook club and got really involved in book's the design process. I ended up illustrating the cover, designing various original tailpieces, and having my art bring together the final aesthetic of the book. I reused some of the ideas I sketched from back then to inspire the color palette and animations you see on the home page, and the rest was designed from there.
+### BACKGROUND 
 
-## Other Resources Used {box}
-+ **Figma**:  early design ideation
-+ **Claude**:  sitemap & JS 
-+ **Google Gemini**:  portfolio research  
-+ **W3Schools**: css revision 
+In the Spring of 2026, I reached out to the Entrepreneurship & Innovation Technology Center (ETIC) at New York Tech in hopes of getting involved with their patent work for the NASA Technology Transfer Expansion (T2X) program. Their pre-requisite 25 Hour Certificate Program required completion of a major-aligned project to demonstrate your innovative ability and resourcefulness. 
+
+At the same time, ETIC helped host the Whole Health Community Datathon with the NYC Civic Engagement Committee. Students worked in teams to analyze survey data collected from the five boroughs on the social determinants of health. The datasets came from the CEC's The People's Money participatory budgeting process and contained over 10,000 rows. Long survey answers often cluttered the cells, which made it hard to see relationships in the data.
+
+The datathon centered on analysis and visualization, so I built my 25 Hour Program submission around that same problem.
+
+### ADDITIONAL RESOURCES 
+**Figma**:  early design ideation
+**Claude**:  sitemap & JS 
+**Google Gemini**:  portfolio research  
+**W3Schools**: css revision 
  
 
 

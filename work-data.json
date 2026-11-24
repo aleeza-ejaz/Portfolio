@@ -46,8 +46,7 @@
       "tags": ["Photoshop", "Illustrator", "After Effects", "Gemini", "ChatGPT", "2025"],
       "contentFile": "work-content/Andria.txt",
       "links": [
-        { "label": "View on GitHub ↗", "primary": true, "href": "https://github.com/aleeza-ejaz" },
-        {"label": "View Portfolio ↗", "primary": true, "href": "media/design/designFinal_AE.pdf"}
+        {"label": "View Portfolio ↗", "primary": true, "href": "media/design/designFinal_AE-compressed.pdf"}
       ]
     }
   ]
