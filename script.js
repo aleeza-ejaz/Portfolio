@@ -490,7 +490,7 @@ async function buildWorkDetail(id) {
 
   workDetailContent.innerHTML = `
     <div class="work-detail-header ${color}">
-      <span class="section-label">${p.type}</span>
+      <span class="section-label">${highlightedTitle(p.type)}</span>
       <h2 class="work-detail-title">${highlightedTitle(p.title, color)}</h2>
       <div class="work-detail-tags">${renderTags(p.tags, color)}</div>
     </div>
