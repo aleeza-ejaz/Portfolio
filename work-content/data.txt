@@ -24,24 +24,27 @@ At the same time, ETIC helped host the Whole Health Community Datathon with the 
 
 The datathon centered on analysis and visualization, so I built my 25 Hour Program submission around that same problem.
 
-### ADDITIONAL RESOURCES 
-lorem ipsum 
+### ADDITIONAL NOTES 
+This project was an exploration of how artificial intelligence tools could be used to further develop and support data visualization processes. As a result, the work shared is almost entirely a product of the Anthropic Sonnet 5.6 model directed by myself. 
 
 ## Solution
 I directed the development of a Python script powered by a locally run, open-source LLM (Mistral, running through Ollama). It takes an input CSV and produces three outputs:
 
-**1. An Excel workbook** -  The data is categorized into a 22-column universal schema. A summary tab reads the categorized data and shows counts of the different tags and the relationships found across the dataset.
+**1. An Excel workbook** -  The data is categorized into a 22-column "universal" schema. A summary tab reads the categorized data and shows counts of the different tags and the relationships found across the dataset.
 
 **2. An interactive HTML dashboard** -  Built from the workbook, it turns the generated summaries and pre-defined relationships into customizable visualizations: bar, pie, and line charts, plus cross-tabulations (such as category by location) that can also be displayed as a heatmap. Charts are powered by Plotly.
 
-**3. A failsafe CSV** -  An unmodified copy of the original data, kept so nothing is lost or altered during processing. 
+**3. A failsafe CSV** -  An unmodified copy of the original data, kept as record to ensure nothing is lost or altered during processing. 
 
 To run it, a user installs the packages listed in a requirements file- pulling the latest Mistral model through Ollama- then runs a single command in the terminal to generate all three files. 
 
-## Design Process {gallery}
-media/design/portfolio-wireframe.png | Early wireframe sketches
-media/design/portfolio-system.png | Design system and color tokens
-media/design/portfolio-final.png | Final homepage
+## Media {gallery}
+media/work-content/data/ai_1.png | Mockup UI (Python brower app)
+media/work-content/data/ai_2.png | Mockup UI (Python brower app)
+media/work-content/data/workbook.png | Output - Excel Workbook (Cover Tab)
+media/work-content/data/dashboard.png | Output - Resulting HTML dashboard
+media/work-content/data/pie.png | HTML Dashboard - Pie Visualization 
+media/work-content/data/Heatmap.png | HTML Dashboard - Heatmap Visualization 
 
 ## Outcome {outcome}
 Completion of the 25 Hour Certificate Program, earning a certified microcredential from NYIT. This project also resulted in a job offer from ETIC, where I now work on multimedia prototyping and data visualizaton design for our various [NASA Technology Transfer Expansion](https://technology.nasa.gov/) (T2X) patented prototype contracts and external projects. 

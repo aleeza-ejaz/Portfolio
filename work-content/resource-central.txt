@@ -17,11 +17,7 @@ Designing and building a website that would best convey: "Hi, I'm Aleeza, and th
 
 ### BACKGROUND 
 
-In the Spring of 2026, I reached out to the Entrepreneurship & Innovation Technology Center (ETIC) at New York Tech in hopes of getting involved with their patent work for the NASA Technology Transfer Expansion (T2X) program. Their pre-requisite 25 Hour Certificate Program required completion of a major-aligned project to demonstrate your innovative ability and resourcefulness. 
-
-At the same time, ETIC helped host the Whole Health Community Datathon with the NYC Civic Engagement Committee. Students worked in teams to analyze survey data collected from the five boroughs on the social determinants of health. The datasets came from the CEC's The People's Money participatory budgeting process and contained over 10,000 rows. Long survey answers often cluttered the cells, which made it hard to see relationships in the data.
-
-The datathon centered on analysis and visualization, so I built my 25 Hour Program submission around that same problem.
+In the Spring of 2025, my Data 101 class assigned 
 
 ### ADDITIONAL RESOURCES 
 **Figma**:  early design ideation

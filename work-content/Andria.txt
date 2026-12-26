@@ -11,7 +11,7 @@ Over the course of the semester, we chose a chapter from Italo Calvino's "Invisi
 ### ADDITIONAL RESOURCES
 **Pinterest**
 
-## Design Process {gallery}
+## Media {gallery}
 media/design/portfolio-wireframe.png | Early wireframe sketches
 media/design/portfolio-system.png | Design system and color tokens
 media/design/portfolio-final.png | Final homepage

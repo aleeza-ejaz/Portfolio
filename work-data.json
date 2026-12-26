@@ -26,16 +26,13 @@
       ]
     },
     {
-      "id": "uxreport",
+      "id": "resource-central",
       "category": "Wall",
-      "type": "Documentation · UX",
+      "type": "Product Design · UI/UX",
       "title": "Resource Central — UX Report",
-      "description": "Full UX research write-up: user testing, wireframes, and findings.",
-      "tags": ["UX Research", "Figma", "PDF", "2025"],
-      "contentFile": "work-content/resource-central.txt",
-      "links": [
-        { "label": "Download PDF ↗", "primary": true, "href": "#" }
-      ]
+      "description": "Instructure Canvas LMS course designed to consolidate fragmented commuter resources.",
+      "tags": ["UX Research", "Figma", "Genially", "2025"],
+      "contentFile": "work-content/resource-central.txt"
     },
     {
       "id": "andria",
