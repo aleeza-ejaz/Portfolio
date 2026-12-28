@@ -1,20 +1,21 @@
 ## Overview
 The focus of my Digital Tools course was to give an introduction to creative software and learn to develop story-telling skills through ideation. 
-Over the course of the semester, we chose a chapter from Italo Calvino's "Invisible Cities". 
+Over the course of the semester, we chose a chapter from Italo Calvino's "Invisible Cities" to use as a reference to begin explanding the city it presented
 
 ## DETAILS {box table}
 ### TOOLS USED
 **Adobe Creative Cloud Suite**: Adobe Photoshop, Adobe After Effects, Adobe Illustrator
 **AI Tools**: Google Gemini, ChatGPT, Adobe Firefly
-**Drafting**: Procreate
-
-### ADDITIONAL RESOURCES
-**Pinterest**
+**Drafting & Inspiration**: Procreate, Pinterest
+### Development
+Andria's careful order and celestial influence made me imagine the city as being one to reflect intentional chaos.
 
 ## Media {gallery}
-media/design/portfolio-wireframe.png | Early wireframe sketches
-media/design/portfolio-system.png | Design system and color tokens
-media/design/portfolio-final.png | Final homepage
+media/work-content/andria/map.png | Concept Map - Surface View of City 
+media/work-content/andria/city.png | Concept Scene - Street View of City  
+media/work-content/andria/wheeler.png | Concept Vehicle - Surface Transportation
+media/work-content/andria/character.png | Concept Designs - City Inhabitants & Their Occupations 
+media/work-content/andria/char_render.png | Concept Design - 'Proprietor' Character Render     
+media/work-content/andria/Andria_1.png | Calvino Text (Reference)
+media/work-content/andria/Andria_2.png | Calvino Text Pt. 2 (Reference)
 
-## Outcome {outcome}
-Completion of the 25 Hour Certificate Program, earning a certified microcredential from NYIT. This project also resulted in a job offer from ETIC, where I now work on multimedia prototyping and data visualizaton design. 

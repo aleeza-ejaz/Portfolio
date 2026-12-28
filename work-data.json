@@ -26,6 +26,30 @@
       ]
     },
     {
+      "id": "ease-on",
+      "category": "Wall",
+      "type": "Figma · Artificial Intelligence",
+      "title": "Ease-On App UI",
+      "description": "The concept UI screens for a mental health social media app promoting the creation of support circles.",
+      "tags": ["Figma", "Anthropic Claude", "2026"],
+      "contentFile": "work-content/ease-on.txt",
+      "links": [
+        {"label": "View Wireframes ↗", "primary": true, "href": "https://www.figma.com/design/UaG9CejaRSL23zsfLVNTWU/Ease-On--Concept-Screens-?node-id=0-1&t=zrqltkNL4Utt62V0-1"}
+      ]
+    },
+    {
+      "id": "andria",
+      "category": "Planet",
+      "type": "Adobe Creative Cloud · Generative AI",
+      "title": "Worldbuilding Exploration",
+      "description": "A semester-long exploration of the city of Andria, inspired by Italo Calvino's 'Invisible Cities'",
+      "tags": ["Adobe Photoshop", "Adobe Illustrator", "After Effects", "Google Gemini", "OpenAI ChatGPT", "2025"],
+      "contentFile": "work-content/Andria.txt",
+      "links": [
+        {"label": "View Final Portfolio ↗", "primary": true, "href": "media/design/designFinal_AE-compressed.pdf"}
+      ]
+    },
+    {
       "id": "resource-central",
       "category": "Wall",
       "type": "Product Design · UI/UX",
@@ -33,18 +57,6 @@
       "description": "Instructure Canvas LMS course designed to consolidate fragmented commuter resources.",
       "tags": ["UX Research", "Figma", "Genially", "2025"],
       "contentFile": "work-content/resource-central.txt"
-    },
-    {
-      "id": "andria",
-      "category": "Wall",
-      "type": "Adobe Creative Cloud · Artificial Intelligence",
-      "title": "Worldbuilding Project",
-      "description": "Object-oriented application built for an intro to programming course.",
-      "tags": ["Photoshop", "Illustrator", "After Effects", "Gemini", "ChatGPT", "2025"],
-      "contentFile": "work-content/Andria.txt",
-      "links": [
-        {"label": "View Portfolio ↗", "primary": true, "href": "media/design/designFinal_AE-compressed.pdf"}
-      ]
     }
   ]
 }
